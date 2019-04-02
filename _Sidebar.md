@@ -8,7 +8,7 @@
 
 1.4 [Voorbereiden van particle sensor kabel](https://github.com/pxltech/pxlairquality/wiki/Voorbereiden-van-particle-sensor-kabel)
 
-1.5 [Voorbereiden van de Grove connector]()
+1.5 [Voorbereiden van de Grove connector](https://github.com/pxltech/pxlairquality/wiki/Voorbereiden-van-de-Grove-connector)
 
 1.6 [DC<->DC naar de Grove]()
 
