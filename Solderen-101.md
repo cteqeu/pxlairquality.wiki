@@ -1,5 +1,3 @@
-# Solderen 101
-
 Bekijk [deze video](https://www.youtube.com/watch?v=aoD2aUvnQXg) en [deze video](https://www.youtube.com/watch?v=BLfXXRfRIzY) om te begrijpen hoe het beste gesoldeerd wordt.
 
 ```
