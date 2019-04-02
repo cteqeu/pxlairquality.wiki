@@ -2,7 +2,7 @@
 
 1.1 [Solderen 101](https://github.com/pxltech/pxlairquality/wiki/Solderen-101)
 
-1.2 [Waarom?]()
+1.2 [Waarom?](https://github.com/pxltech/pxlairquality/wiki/Waarom)
 
 1.3 [De particle sensor connector]()
 
