@@ -6,7 +6,7 @@
 
 1.3 [De particle sensor connector]()
 
-1.4 [Voorbereiden van particle sensor kabel]()
+1.4 [Voorbereiden van particle sensor kabel](https://github.com/pxltech/pxlairquality/wiki/Voorbereiden-van-particle-sensor-kabel)
 
 1.5 [Voorbereiden van de Grove connector]()
 
