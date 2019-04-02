@@ -14,6 +14,6 @@
 
 1.7 [DC<->DC naar de particle sensor](https://github.com/pxltech/pxlairquality/wiki/DC---DC-naar-de-particle-sensor)
 
-1.8 [Finishing touches]()
+1.8 [Finishing touches](https://github.com/pxltech/pxlairquality/wiki/Finishing-touches)
 
 1.9 [Links]()
