@@ -1,4 +1,7 @@
 # Inhoud
+
+[HOME](https://github.com/pxltech/pxlairquality/wiki)
+
 1. Hoe de PM3015 particle sensor aansluiten
 
     1. [Solderen 101](https://github.com/pxltech/pxlairquality/wiki/Solderen-101)
