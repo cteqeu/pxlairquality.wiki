@@ -4,7 +4,7 @@
 
 1.2 [Waarom?](https://github.com/pxltech/pxlairquality/wiki/Waarom)
 
-1.3 [De particle sensor connector]()
+1.3 [De particle sensor connector](https://github.com/pxltech/pxlairquality/wiki/De-particle-sensor-connector)
 
 1.4 [Voorbereiden van particle sensor kabel](https://github.com/pxltech/pxlairquality/wiki/Voorbereiden-van-particle-sensor-kabel)
 
