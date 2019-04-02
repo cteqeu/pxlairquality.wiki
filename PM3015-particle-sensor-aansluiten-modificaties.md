@@ -22,6 +22,7 @@ Voor deze aanpassingen te doen is het handig om een paar dingen bij de hand te h
 - Deze wiki
 - [De datasheet van de particle sensor][particle-sensor-datasheet] (pagina 5/19)
 - Een soldeerbout en benodigdheden om hiermee te werken
+- Krimpkous
 
 - **Particle Sensor met connector:**
 
@@ -31,9 +32,32 @@ Voor deze aanpassingen te doen is het handig om een paar dingen bij de hand te h
 
 ![grove connector][grove-connector-general]
 
-## 1. De particle sensor connector
+- **Schema:**
+```
+                                    +-----------------------+
+                                    | SHDN                  |
+                                    |                       |
+                            +-------+ VIN                   |
++---------------------+     |       |             DC<->DC   |
+|                ZWART+-------+-----+ GND                   |
+|                     |     | |     |                       |
+|                ROOD +-----+ |   +-+ VOUT                  |
+| GROVE               |       |   | +-----------------------+
+|                GEEL +---+   |   |
+|                     |   |   |   |
+|                WIT  +-+ |   |   |
++---------------------+ | |   |   |                                  +------------------+
+                        | |   +--------------------------------------+GND               |
+                        | |       |                                  |                  |
+                        | |       +----------------------------------+5V                |
+                        | |                                          |    Particle      |
+                        +--------------------------------------------+RX                |
+                          |                                          |                  |
+                          +------------------------------------------+TX                |
+                                                                     +------------------+
+```
 
-Het makkelijkste is om het moeilijkste eerst uit de weg te halen.
+## De particle sensor connector
 
 De particle sensor heeft 8 pinnen op zijn connector waarvan maar 4 nodig zijn:
 - 5V
@@ -51,6 +75,8 @@ De GND pin zal direct van de Mbili op zowel de particle sensor als DC<->DC conve
 
 ---------------------------------------------------------------------------------------------------------------
 
+### 1. Voorbereiden van particle sensor kabel
+
 De connector van de particle sensor heeft markeringen aan de onderkant van de kabel. De meest rechtse draad is pin 1, de meest linkse is pin 8.
 
 ![connector-cut1][connector-cut1]
@@ -65,8 +91,111 @@ Ma het afknippen van de niet nuttige draden kunnen de overige gestript worden.
 ![](https://i.imgur.com/jmrQBpf.jpg)
 ![](https://i.imgur.com/Msuul3K.jpg)
 
+----------------------------------------------------------------------------------------------------------------
+
+### 2. Voorbereiden van de Grove connector
+
+Zoals bij de particle sensor mag ook hier de kop afgekipt worden.
+
+![](https://i.imgur.com/CqVpmdd.jpg)
+![](https://i.imgur.com/4caTlKu.jpg)
+![](https://i.imgur.com/5iu7JF7.jpg)
+
+Ook hier mogen de overige draden gestript worden.
+
+![](https://i.imgur.com/3CBjDJ2.jpg)
+![](https://i.imgur.com/BiyjIQA.jpg)
+
+Het maak het solderen makkelijker om de draden nu al te vertinnen.
+
+![](https://i.imgur.com/WeGLLIZ.jpg)
+
+Het is een goed idee om nu de krimpkous al over de draden te doen sinds dit niet meer gaat eenmaal alles vast zit aan elkaar.
+
+**Doe dit voor elke draad**
+
+![](https://i.imgur.com/Pa1q5UA.jpg)
+![](https://i.imgur.com/4XNwL30.jpg)
+
+----------------------------------------------------------------------------------------------------------------
+
+### 3.DC<->DC naar de Grove
+
+Het makkelijkste is om de male headers eerst vast te solderen en daarna deze ook te vertinnen. Zoals [hier](https://i.imgur.com/ZdR1OKe.gifv).
+
+1 van de pinnen van de DC<->DC converter word niet gebruikt die mag afgeknipt worden (\SHDN).
+
+Hierna kan de Grove connector vast gesoldeerd worden aan de DC<->DC converter.
+
+Dan kan de Vcc (rood) en de GND (zwart) van de grove connector vast gesoldeerd worden aan de DC<->DC converter.
+Als nog eens naar het schema gekeken wrod maakt dit het wat makkelijker.
+```
+                                    +-----------------------+
+                                    | SHDN                  |
+                                    |                       |
+                            +-------+ VIN                   |
++---------------------+     |       |             DC<->DC   |
+|                ZWART+-------+-----+ GND                   |
+|                     |     | |     |                       |
+|                ROOD +-----+ |   +-+ VOUT                  |
+| GROVE               |       |   | +-----------------------+
+|                GEEL +---+   |   |
+|                     |   |   |   |
+|                WIT  +-+ |   |   |
++---------------------+ | |   |   |                                  +------------------+
+                        | |   +--------------------------------------+GND               |
+                        | |       |                                  |                  |
+                        | |       +----------------------------------+5V                |
+                        | |                                          |    Particle      |
+                        +--------------------------------------------+RX                |
+                          |                                          |                  |
+                          +------------------------------------------+TX                |
+                                                                     +------------------+
+
+```
+
+![](https://i.imgur.com/3wozco3.jpg)
+![](https://i.imgur.com/SOuKGMd.jpg)
+
+----------------------------------------------------------------------------------------------------------------
+
+### 4.DC<->DC naar de particle sensor
+
+Bij de particle sensor moet opgelet worden dat deze zeker goed aangesloten wordt.
+
+**Let dus zeker goed op het schema en de kleuren/aanduidingen van de draden!**
+
+```
+                                    +-----------------------+
+                                    | SHDN                  |
+                                    |                       |
+                            +-------+ VIN                   |
++---------------------+     |       |             DC<->DC   |
+|                ZWART+-------+-----+ GND                   |
+|                     |     | |     |                       |
+|                ROOD +-----+ |   +-+ VOUT                  |
+| GROVE               |       |   | +-----------------------+
+|                GEEL +---+   |   |
+|                     |   |   |   |
+|                WIT  +-+ |   |   |
++---------------------+ | |   |   |                                  +------------------+
+                        | |   +--------------------------------------+GND               |
+                        | |       |                                  |                  |
+                        | |       +----------------------------------+5V                |
+                        | |                                          |    Particle      |
+                        +--------------------------------------------+RX                |
+                          |                                          |                  |
+                          +------------------------------------------+TX                |
+                                                                     +------------------+
+
+```
 
 
+
+
+
+
+----------------------------------------------------------------------------------------------------------------
 [particle-sensor-general]: https://i.imgur.com/PZDy7rF.jpg
 [particle-sensor-datasheet]: https://github.com/pxltech/pxlairquality/blob/master/General/Datasheets/Sensor_Air_Quality_Cubic_PM3015_DS.pdf
 [particle-sensor-pinout]: https://i.imgur.com/AWOrziX.png
