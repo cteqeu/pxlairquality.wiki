@@ -119,7 +119,7 @@ Het is een goed idee om nu de krimpkous al over de draden te doen sinds dit niet
 
 ----------------------------------------------------------------------------------------------------------------
 
-### 3.DC<->DC naar de Grove
+### 3. DC<->DC naar de Grove
 
 Het makkelijkste is om de male headers eerst vast te solderen en daarna deze ook te vertinnen. Zoals [hier](https://i.imgur.com/ZdR1OKe.gifv).
 
