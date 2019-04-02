@@ -12,7 +12,7 @@
 
 1.6 [DC<->DC naar de Grove](https://github.com/pxltech/pxlairquality/wiki/DC---DC-naar-de-Grove)
 
-1.7 [DC<->DC naar de particle sensor]()
+1.7 [DC<->DC naar de particle sensor](https://github.com/pxltech/pxlairquality/wiki/DC---DC-naar-de-particle-sensor)
 
 1.8 [Finishing touches]()
 
