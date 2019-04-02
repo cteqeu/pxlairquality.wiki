@@ -18,4 +18,4 @@ Grove Connector
 ![Grove Connector][Grove-connector-general]
 
 [Particle-Sensor-general]: https://i.imgur.com/PZDy7rF.jpg
-[Grove-connector-general]: https://imgur.com/CqVpmdd
+[Grove-connector-general]: https://i.imgur.com/CqVpmdd.jpg
