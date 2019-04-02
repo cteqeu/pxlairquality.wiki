@@ -6,10 +6,10 @@ Bekijk [deze video](https://www.youtube.com/watch?v=aoD2aUvnQXg) en [deze video]
 
 ```
 ALGEMENE TIPS: 
-1. Raak de tip AUB niet aan... een soldeebout is wordt nog steeds warm.
+1. Raak de tip AUB niet aan... een soldeerbout is wordt nog steeds warm.
 2. Probeer zo snel mogelijk te solderen. Als de soldeerbout te lang iets aanraakt 
-   is de kans goort dat het gewoon verbrand. (Kort en krachtig)
-3. Probeer de damp die die bout los laat niet te veel in het gezicht te krijgen.
+   is de kans groot dat het gewoon verbrand. (Kort en krachtig)
+3. Probeer de damp die de bout los laat niet te veel in het gezicht te krijgen.
 4. Maak de tip voldoende zuiver. Een vuile tip maakt het alleen maar moeilijker te solderen.
 ```
 
@@ -95,7 +95,7 @@ Ma het afknippen van de niet nuttige draden kunnen de overige gestript worden.
 
 ### 2. Voorbereiden van de Grove connector
 
-Zoals bij de particle sensor mag ook hier de kop afgekipt worden.
+Zoals bij de particle sensor mag ook hier de kop afgeknipt worden.
 
 ![](https://i.imgur.com/CqVpmdd.jpg)
 ![](https://i.imgur.com/4caTlKu.jpg)
@@ -128,7 +128,7 @@ Het makkelijkste is om de male headers eerst vast te solderen en daarna deze ook
 Hierna kan de Grove connector vast gesoldeerd worden aan de DC<->DC converter.
 
 Dan kan de Vcc (rood) en de GND (zwart) van de grove connector vast gesoldeerd worden aan de DC<->DC converter.
-Als nog eens naar het schema gekeken wrod maakt dit het wat makkelijker.
+Als nog eens naar het schema gekeken word maakt dit het wat makkelijker.
 ```
                                     +-----------------------+
                                     | SHDN                  |
@@ -159,11 +159,13 @@ Als nog eens naar het schema gekeken wrod maakt dit het wat makkelijker.
 
 ----------------------------------------------------------------------------------------------------------------
 
-### 4.DC<->DC naar de particle sensor
+### 4. DC<->DC naar de particle sensor
 
 Bij de particle sensor moet opgelet worden dat deze zeker goed aangesloten wordt.
 
 **Let dus zeker goed op het schema en de kleuren/aanduidingen van de draden!**
+
+**Ook hier is het handig om de krimpkous al over de draden te doen.**
 
 ```
                                     +-----------------------+
@@ -189,11 +191,39 @@ Bij de particle sensor moet opgelet worden dat deze zeker goed aangesloten wordt
                                                                      +------------------+
 
 ```
+Eerst zullen de data draden aangesloten worden (de RX en TX draden).
 
+De witte draad van de grove connector zal naar draad 7 gaan van de particle sensor.
 
+De gele draad van de grove connector zal naar draad 6 gaan van de particle sensor.
 
+![](https://i.imgur.com/ugmttny.jpg)
 
+Als dat in orde is gaan de 5V en GND draden vast gezet worden.
 
+De GND (zwart) draad van de grove connector gaat naar de GND van de DC<->DC module.
+
+De Vcc (rood) draad van de grove connector gaat naar de VIN van de DC<->DC module.
+
+(In het voorbeeld is de draad aan de buiging van de male header in gesoldeerd. Dit is niet echt goede practice maar voor deze applicaties werkt het redelijk goed.)
+
+![](https://i.imgur.com/Kqg3w5H.jpg)
+
+----------------------------------------------------------------------------------------------------------------
+
+### 4. Finishing touches
+
+Als alles goed verlopen is zou de kabel er nu ongeveer zo moeten uitzien:
+
+![](https://i.imgur.com/jC9s6FB.jpg)
+
+Nu is het de tijd om alles na te meten zodat het zeker is dat alles klop zoals het in het schema staat. (Tussen de rode draad van de grove connector en de 5V van de particle sensor zou geen continuiteit gemeten mogen worden.)
+
+![](https://i.imgur.com/vPzI39v.jpg)
+
+Als alles na gemeten is en het is zeker dat alles in orde is kan de krimpkous gekrimpt worden en ten slotten nog 1 grote krimpkous over heel de kabel gekrompen worden.
+
+![](https://i.imgur.com/8bSR0NW.jpg)
 
 ----------------------------------------------------------------------------------------------------------------
 [particle-sensor-general]: https://i.imgur.com/PZDy7rF.jpg
