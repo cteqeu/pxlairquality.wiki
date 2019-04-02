@@ -10,7 +10,7 @@
 
 1.5 [Voorbereiden van de Grove connector](https://github.com/pxltech/pxlairquality/wiki/Voorbereiden-van-de-Grove-connector)
 
-1.6 [DC<->DC naar de Grove]()
+1.6 [DC<->DC naar de Grove](https://github.com/pxltech/pxlairquality/wiki/DC---DC-naar-de-Grove)
 
 1.7 [DC<->DC naar de particle sensor]()
 
